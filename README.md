@@ -1,27 +1,35 @@
 # PricePulse LK
 
-A simple machine learning project about food prices in Colombo, Sri
-Lanka.
+PricePulse LK is a small machine learning project that explores historical retail food prices in Colombo, Sri Lanka.
 
-This project uses past retail food prices to try three things:
+The project uses the available dataset to explore three tasks:
 
-1.  Predict the next recorded price of selected food items.
-2.  Classify whether a price is increasing, stable, or decreasing.
-3.  Group food items with similar price behaviour.
+1. Predict the next recorded price of selected food items.
+2. Classify whether a price is increasing, stable or decreasing.
+3. Group food items with similar price behaviour.
 
-## What I used
+This is a learning project. It is not a real-world market forecasting service.
 
--   Python
--   Pandas and NumPy
--   Matplotlib
--   Scikit-learn
--   Linear Regression and Decision Tree Regression
--   Logistic Regression and Decision Tree Classification
--   K-Means clustering
+## Technologies Used
 
-## Project files
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
 
-``` text
+## Machine Learning Methods Explored
+
+| Task | Methods |
+|---|---|
+| Price prediction | Linear Regression, Decision Tree Regression |
+| Price movement classification | Logistic Regression, Decision Tree Classification |
+| Grouping food items | K-Means Clustering |
+
+## Project Structure
+
+```text
 PricePulse-LK/
 ├── README.md
 ├── pricepulse_sri_lanka.csv
@@ -33,68 +41,70 @@ PricePulse-LK/
 
 ## Dataset
 
-The dataset contains Colombo retail food prices.
+- **File:** `pricepulse_sri_lanka.csv`
+- **Coverage:** Colombo retail food prices
+- **Period in the current dataset:** 2019-12-28 to 2026-11-28
+- **Source:** Macro Lab compilation of data attributed to the Department of Census and Statistics (DCS).
 
--   File: `pricepulse_sri_lanka.csv`
--   Period: 2019-12-28 to 2026-11-28
--   Source: Macro Lab compilation of data attributed to the Department
-    of Census and Statistics (DCS)
+**Important:** The dataset represents Colombo prices, not prices across all of Sri Lanka. Macro Lab states that its dataset is not an official DCS publication.
 
-**Note:** These are Colombo prices, not prices for the whole of Sri
-Lanka. Macro Lab says its dataset is not an official DCS publication.
+Sources:
 
-Sources: - [Macro Lab -- Retail Weekly
-Prices](https://macrolab.lk/data/prices-and-inflation/retail-weekly/) -
-[Department of Census and Statistics -- Retail
-Prices](https://www.statistics.gov.lk/InflationAndPrices/StaticalInformation/RetailPrices)
+- [Macro Lab — Retail Weekly Prices](https://macrolab.lk/data/prices-and-inflation/retail-weekly/)
+- [Department of Census and Statistics — Retail Prices](https://www.statistics.gov.lk/InflationAndPrices/StaticalInformation/RetailPrices)
 
-## How to run
+## How to Run
 
-### Google Colab
+### Option 1: Google Colab
 
-1.  Open the notebook in `notebooks/`.
-2.  Upload `pricepulse_sri_lanka.csv` if it is not available in the
-    session.
-3.  Run the notebook cells from top to bottom.
+1. Open the notebook in the `notebooks/` folder.
+2. Upload `pricepulse_sri_lanka.csv` if it is not already available in the Colab session.
+3. Run the notebook cells from top to bottom.
 
-### On your computer
+### Option 2: Run on Your Computer
+
+Make sure Python is installed.
 
 Install the required packages:
 
-``` bash
+```bash
 python -m pip install -r requirements.txt
 ```
 
-Then start Jupyter:
+Start Jupyter Notebook:
 
-``` bash
+```bash
 jupyter notebook
 ```
 
-Open the notebook in the `notebooks` folder and run the cells.
+Open `notebooks/01_PricePulse_Data_Inspection.ipynb` and run the cells.
 
-## Results so far
+## Results So Far
 
--   Linear Regression was slightly better than the simple baseline for
-    price prediction, but the improvement was small.
--   Price-movement classification was tested using Anamalu prices. The
-    results were low.
--   K-Means grouped the 10 selected food items into two groups.
+- Linear Regression performed slightly better than the simple baseline for price prediction, but the improvement was small.
+- Price-movement classification was tested using Anamalu prices. The results were low.
+- K-Means grouped the ten selected food items into two groups.
 
-These are early results. They do not mean that the project can
-accurately predict future market prices.
+These are early experimental results. They do not show that the project can accurately predict future market prices.
 
 ## Limitations
 
--   The dataset covers Colombo only.
--   The data comes from a Macro Lab compilation, not a direct DCS
-    download.
--   The dates are not always exactly seven days apart.
--   Classification was tested on one food item only.
--   More testing is needed to improve and check the results.
+- The dataset covers Colombo only.
+- The data comes from a Macro Lab compilation, not a direct DCS download.
+- The dates are not always exactly seven days apart.
+- Classification was tested on one food item only.
+- More testing and evaluation are needed.
 
-## Project status
+## My Learning and Development
 
-This is a small educational project that I am developing to learn and
-practise machine learning. It is not a real-world price prediction
-system.
+I used this project to practise data inspection, data handling, visualisation and basic machine learning methods with Python.
+
+I used AI tools, including ChatGPT, to help with parts of the implementation. I am continuing to review the notebook and improve my understanding of the data preparation, model training and evaluation steps.
+
+**Project status:** Personal learning project — experimental and under development.
+
+## Author
+
+Nitharsan
+
+GitHub: [Nithu999](https://github.com/Nithu999)
